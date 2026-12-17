@@ -5,6 +5,8 @@ players running [Rockbox](https://www.rockbox.org/). iTunes, revived, minus the
 weight: uTunes talks to your player as a plain USB drive and follows Rockbox's
 own filesystem, playlist, and album-art conventions.
 
+![uTunes library view with album-grouped tracks and the playlists panel](media/landing.png)
+
 ## Features
 
 - **Device detection** — finds mounted Rockbox volumes by looking for
@@ -38,6 +40,12 @@ own filesystem, playlist, and album-art conventions.
   previous backup.
 - **Safe eject** — one-click unmount (udisksctl with umount fallback) once
   all staged changes are saved or discarded.
+
+## Screenshots
+
+| Graphical equalizer editor | Backups |
+| --- | --- |
+| ![Equalizer editor with per-band gain sliders and frequency/Q inputs](media/EQ.png) | ![Backups dialog with folder, content selection, and restore options](media/backups.png) |
 
 ## Requirements
 
